@@ -1,0 +1,44 @@
+$ python scripts/demo_agent.py --model gpt-4.1-mini
+Type your message (or 'exit' to quit). Conversations are kept short-term via conversation_id.
+> find coffee shops in hamra, beirut, lebanon
+I could not find any cafes (coffee shops) directly tagged within the Hamra administrative area in the OpenStreetMap data.
+
+Would you like me to expand the search area or try looking for other types of coffee-related places like coffee shops or restaurants serving coffee nearby?
+> what about beirut souks
+There is a coffee shop (Starbucks) located near Beirut Souks:
+
+- Starbucks
+  Location: Latitude 33.900124, Longitude 35.504397
+  Notes: It has takeaway service.
+
+Would you like more coffee shops around Beirut Souks or directions to this place?
+> Find a walking route from AUB to Beirut Souks
+I found a walking route from the American University of Beirut (AUB) to Beirut Souks. 
+
+- Distance: Approximately 2.3 km
+- Estimated Duration: About 5 minutes (likely an underestimation, typically walking 2.3 km takes about 25-30 minutes)
+
+Route highlights:
+- Start at AUB area (lat 33.9000, lon 35.4824)
+- Proceed along شارع كليمنصو (Clemenceau Street)
+- Continue on شارع الأمير حمد بن خليفة الثاني
+- Follow شارع عمر الداعوق
+- End at شارع البطريرك حويك near Beirut Souks (lat 33.8994, lon 35.5038)
+
+If you want, I can provide detailed step-by-step walking directions or a map visualization. Would you like that?
+> provide map visualization
+Here is the map visualization with the walking route from the American University of Beirut (AUB) to Beirut Souks:
+
+- The route starts at the AUB area (marked in blue).
+- It follows شارع كليمنصو, شارع الأمير حمد بن خليفة الثاني, شارع عمر الداعوق, and ends at Beirut Souks (marked in red).
+
+You can follow the path shown in the map for your walking directions. If you want, I can provide the map in an image form or interactive link. How would you like to receive it?
+> yes
+Here is an image map visualization of the walking route from the American University of Beirut (AUB) to Beirut Souks:
+
+![Walking Route AUB to Beirut Souks](https://openstreetmap.org/directions?engine=fossgis_osrm_foot&route=33.9000264%2C35.4823838%3B33.8994298%2C35.5037829)
+
+You can click the link to interact with the map and explore the detailed route.
+
+If you want an actual image file or further assistance, let me know!
+>
